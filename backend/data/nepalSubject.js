@@ -1,0 +1,90 @@
+export const NEPAL_SUBJECTS = {
+  Nursery: ["English", "Nepali", "Mathematics", "Moral Education"],
+  LKG: ["English", "Nepali", "Mathematics", "GK"],
+  UKG: ["English", "Nepali", "Mathematics", "GK"],
+
+  1: ["English", "Nepali", "Mathematics", "Science", "Social Studies"],
+  2: ["English", "Nepali", "Mathematics", "Science", "Social Studies"],
+  3: ["English", "Nepali", "Mathematics", "Science", "Social Studies"],
+  4: ["English", "Nepali", "Mathematics", "Science", "Social Studies"],
+  5: [
+    "English",
+    "Nepali",
+    "Mathematics",
+    "Science",
+    "Social Studies",
+    "Health",
+  ],
+
+  6: [
+    "English",
+    "Nepali",
+    "Mathematics",
+    "Science",
+    "Social Studies",
+    "Health",
+    "Computer",
+  ],
+  7: [
+    "English",
+    "Nepali",
+    "Mathematics",
+    "Science",
+    "Social Studies",
+    "Health",
+    "Computer",
+  ],
+  8: [
+    "English",
+    "Nepali",
+    "Mathematics",
+    "Science",
+    "Social Studies",
+    "Health",
+    "Optional Mathematics",
+    "Computer",
+  ],
+
+  9: [
+    "English",
+    "Nepali",
+    "Mathematics",
+    "Science",
+    "Social Studies",
+    "Computer",
+    "Economics",
+  ],
+  10: [
+    "English",
+    "Nepali",
+    "Mathematics",
+    "Science",
+    "Social Studies",
+    "Computer",
+    "Economics",
+  ],
+
+  11: [
+    "English",
+    "Nepali",
+    "Economics",
+    "Business Studies",
+    "Computer Science",
+  ],
+  12: [
+    "English",
+    "Nepali",
+    "Economics",
+    "Business Studies",
+    "Computer Science",
+  ],
+
+  Bachelors: ["English", "Economics", "Business Studies", "Computer Science"],
+
+  Masters: [
+    "Advanced Economics",
+    "Management",
+    "Computer Science",
+    "Research Methodology",
+  ],
+};
